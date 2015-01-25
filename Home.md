@@ -1,9 +1,4 @@
-## Welcome to the Datura wiki!
+## How to dev
 
+## How to contribute
 
-Datura is a front-end for [Radish](https://github.com/dhoko/Radish)
-
-
-<div align="center">
-<img src="http://datura.remitaines.com/logoPlante.png">
-</div>
